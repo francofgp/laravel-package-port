@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-html-to-markdown",
+    "name": "github.com/bowerbird-si/laravel-go-html-to-markdown",
+    "description": "Go port of league/html-to-markdown: extensible HTML to Markdown converter for Laravel for Go.",
+    "status": "in-progress",
+    "capabilities": [
+        "templating"
+    ]
+}

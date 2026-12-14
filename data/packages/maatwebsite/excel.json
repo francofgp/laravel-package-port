@@ -19,6 +19,11 @@
                     "url": "https://github.com/qax-os/excelize",
                     "relation": "similar",
                     "general_purpose": true
+                },
+                {
+                    "name": "github.com/assurrussa/laravel-go-excel",
+                    "url": "https://github.com/assurrussa/laravel-go-excel",
+                    "relation": "similar"
                 }
             ]
         },

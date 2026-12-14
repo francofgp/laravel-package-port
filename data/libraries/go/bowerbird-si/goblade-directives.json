@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/goblade-directives",
+    "name": "github.com/bowerbird-si/goblade-directives",
+    "description": "Go port of appstract/laravel-blade-directives: handy extra Blade directives for goblade and Laravel for Go.",
+    "status": "in-progress",
+    "capabilities": [
+        "templating"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "go:github.com/bowerbird-si/goblade"
+        }
+    ]
+}

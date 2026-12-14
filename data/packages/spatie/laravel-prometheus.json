@@ -7,5 +7,17 @@
     "capabilities": [
         "tracing"
     ],
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "No direct port yet. Bowerbird SI's laravel-rust-prometheus is a metrics registry and HTTP duration middleware, not a port of this package's collectors and export route.",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-prometheus",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-prometheus",
+                    "relation": "similar"
+                }
+            ]
+        }
+    }
 }

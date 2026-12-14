@@ -9,8 +9,10 @@
     ],
     "ports": {
         "go": {
-            "status": "not-applicable",
-            "notes": "Laravel for Go has no Blade. Inertia + React apps use icon packages from npm, and `html/template` views can inline SVGs."
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/goblade-icons",
+            "url": "https://github.com/bowerbird-si/goblade-icons",
+            "notes": "Port of blade-icons for goblade, a Blade engine for Laravel for Go, by Bowerbird SI, released as v0.1.0 (alpha). Renders inline SVG icons with Blade Icons' class and attribute merge rules."
         },
         "rust": {
             "status": "in-progress",

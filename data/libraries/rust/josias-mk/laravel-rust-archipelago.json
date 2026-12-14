@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/josias-mk/laravel-rust-archipelago",
+    "name": "laravel-archipelago",
+    "description": "Signed calls, reliable events and read-only copies of rows between separate Laravel for Rust services.",
+    "status": "ported",
+    "capabilities": [
+        "message-queues",
+        "api-clients"
+    ]
+}

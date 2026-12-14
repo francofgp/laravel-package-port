@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-og-image",
+    "name": "laravel-rust-og-image",
+    "description": "Open Graph SVG and PNG card generator with cached fonts and pluggable templates for Laravel for Rust.",
+    "status": "in-progress",
+    "capabilities": [
+        "seo-meta-tags",
+        "image-processing"
+    ]
+}

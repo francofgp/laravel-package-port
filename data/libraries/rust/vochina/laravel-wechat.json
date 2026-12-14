@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/vochina/laravel-wechat",
+    "name": "laravel-wechat",
+    "description": "WeChat Official Account and Mini Program APIs for Laravel for Rust, with configuration, routing and token caching.",
+    "status": "in-progress",
+    "capabilities": [
+        "api-clients",
+        "social-login"
+    ]
+}

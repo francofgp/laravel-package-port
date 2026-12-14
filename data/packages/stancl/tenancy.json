@@ -75,6 +75,11 @@
                     "url": "https://github.com/Pukar777/laravel-tenantkit",
                     "relation": "similar",
                     "notes": "Database-per-tenant only (PostgreSQL and SQLite); no cache, queue, storage or session isolation yet."
+                },
+                {
+                    "name": "laravel-rust-tenants",
+                    "url": "https://github.com/Eng-Abdelrahman-Mostafa/laravel-rust-tenants",
+                    "relation": "similar"
                 }
             ]
         }

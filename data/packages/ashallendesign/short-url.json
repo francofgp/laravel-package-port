@@ -17,12 +17,19 @@
                 {
                     "name": "laravel-rust-short-url",
                     "url": "https://github.com/jeffersongoncalves/laravel-rust-short-url"
+                },
+                {
+                    "name": "laravel-rust-short-url",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-short-url",
+                    "relation": "port"
                 }
             ]
         },
         "go": {
-            "status": "needs-port",
-            "notes": "No direct port yet. laravel-go-shortener is a shortlink redirect and visit analytics kit, and laravel-go-short-url ports jeffersongoncalves/laravel-short-url; neither is a port of this package.",
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/laravel-go-short-url",
+            "url": "https://github.com/bowerbird-si/laravel-go-short-url",
+            "notes": "Direct community port by Bowerbird SI, released as v0.1.0 (alpha): database storage, redirect routes, single-use and expiring links, visit tracking and query forwarding.",
             "alternatives": [
                 {
                     "name": "github.com/kitze/laravel-go-shortener",

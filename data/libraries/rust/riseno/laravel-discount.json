@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-discount",
+    "name": "laravel-discount",
+    "description": "Discount codes, automatic discounts and their redemption for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ]
+}

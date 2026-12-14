@@ -9,8 +9,10 @@
     ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/oschwald/geoip2-golang/v2` is a general-purpose library, not a Laravel package. Reads MaxMind's GeoIP2 and GeoLite2 databases; it doesn't call IP lookup APIs.",
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/laravel-go-location",
+            "url": "https://github.com/bowerbird-si/laravel-go-location",
+            "notes": "Direct community port by Bowerbird SI, released as v0.1.0 (alpha): pluggable drivers, fallbacks, MaxMind database and testing fakes.",
             "alternatives": [
                 {
                     "name": "github.com/oschwald/geoip2-golang/v2",

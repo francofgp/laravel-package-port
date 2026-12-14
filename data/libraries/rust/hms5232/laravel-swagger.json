@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/hms5232/laravel-swagger-rs",
+    "name": "laravel-swagger",
+    "description": "Serves OpenAPI JSON or YAML files with Swagger UI and Swagger Editor in Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "api-documentation"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "darkaonline/l5-swagger"
+        }
+    ]
+}

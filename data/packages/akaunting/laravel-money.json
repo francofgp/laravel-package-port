@@ -9,8 +9,10 @@
     ],
     "ports": {
         "rust": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. RanaMoizHaider's laravel-money is a separate Money type for Laravel for Rust, not a port of this package's API.",
+            "status": "in-progress",
+            "name": "laravel-rust-money",
+            "url": "https://github.com/bowerbird-si/laravel-rust-money",
+            "notes": "Not published on crates.io yet. Direct community port by Bowerbird SI (alpha): decimal money value objects, currencies, allocation, formatting, casts and Blade helpers.",
             "alternatives": [
                 {
                     "name": "laravel-money",
@@ -19,8 +21,10 @@
             ]
         },
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. kitze's laravel-go-money is a separate integer Money type and FX client for Laravel for Go, not a port of this package's API.",
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/laravel-go-money",
+            "url": "https://github.com/bowerbird-si/laravel-go-money",
+            "notes": "Direct community port by Bowerbird SI, released as v0.1.0 (alpha): money value objects, ISO 4217 currencies, exact arithmetic, allocation, formatting and view helpers.",
             "alternatives": [
                 {
                     "name": "github.com/kitze/laravel-go-money",

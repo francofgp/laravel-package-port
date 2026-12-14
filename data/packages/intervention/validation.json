@@ -1,0 +1,24 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "intervention/validation",
+    "description": "Additional validation rules for the Laravel framework",
+    "repository": "https://github.com/Intervention/validation",
+    "first_party": false,
+    "capabilities": [
+        "validation"
+    ],
+    "ports": {
+        "rust": {
+            "status": "in-progress",
+            "name": "laravel-rust-validation",
+            "url": "https://github.com/bowerbird-si/laravel-rust-validation",
+            "notes": "Direct community port by Bowerbird SI, released as 0.1.0 (alpha): the package's 42 validation rules for Laravel for Rust."
+        },
+        "go": {
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/laravel-go-validation",
+            "url": "https://github.com/bowerbird-si/laravel-go-validation",
+            "notes": "Direct community port by Bowerbird SI, released as v0.1.0 (alpha): the package's 42 validation rules for Laravel for Go."
+        }
+    }
+}

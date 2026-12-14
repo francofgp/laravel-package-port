@@ -23,6 +23,11 @@
                     "name": "github.com/sanlilab/laravel-go-auth/twofactor",
                     "url": "https://github.com/sanlilab/laravel-go-auth/tree/main/twofactor",
                     "relation": "similar"
+                },
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-google2fa",
+                    "url": "https://github.com/bowerbird-si/laravel-go-google2fa",
+                    "relation": "port"
                 }
             ]
         },

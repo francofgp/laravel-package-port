@@ -10,7 +10,7 @@
     "ports": {
         "go": {
             "status": "needs-port",
-            "notes": "No port yet. Laravel for Go's social login has Google, GitHub and Microsoft built in, and `app.SocialProvider` registers any other OAuth 2.0 provider from its URLs, but there is no catalog of ready-made providers, OAuth 1.0a or Sign in with Apple. laravel-go-social adds GitLab, Discord and LINE providers.",
+            "notes": "No port yet. Laravel for Go's social login has Google, GitHub and Microsoft built in, and `app.SocialProvider` registers any other OAuth 2.0 provider from its URLs, but there is no catalog of ready-made providers, OAuth 1.0a or Sign in with Apple. laravel-go-social adds GitLab, Discord and LINE providers. laravel-go-openid-connect adds any OpenID Connect issuer as a provider.",
             "alternatives": [
                 {
                     "name": "laravel-go-socialite",
@@ -19,6 +19,11 @@
                 {
                     "name": "github.com/invokable/laravel-go-social",
                     "url": "https://github.com/invokable/laravel-go-social",
+                    "relation": "similar"
+                },
+                {
+                    "name": "github.com/adrum/laravel-go-openid-connect",
+                    "url": "https://github.com/adrum/laravel-go-openid-connect",
                     "relation": "similar"
                 }
             ]
@@ -42,7 +47,7 @@
                 },
                 {
                     "name": "laravel-openid-connect",
-                    "url": "https://github.com/adrum/openid-connect-rust"
+                    "url": "https://github.com/adrum/laravel-rust-openid-connect"
                 },
                 {
                     "name": "laravel-rust-oidc",

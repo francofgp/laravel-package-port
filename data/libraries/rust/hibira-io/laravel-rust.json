@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/hibira-io/laravel-rust",
+    "name": "hibira-laravel-rust",
+    "description": "Chat stored in the application's own database, with Hibira carrying only realtime hints over the reverb broadcast connection.",
+    "status": "in-progress",
+    "capabilities": [
+        "websockets"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/mpyw/laravel-go-lint",
+    "name": "github.com/mpyw/laravel-go-lint",
+    "description": "Go analyzers that catch the mistakes Laravel for Go would panic on at run time, such as wrong relationship and column names.",
+    "status": "ported",
+    "capabilities": [
+        "static-analysis"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "larastan/larastan"
+        }
+    ]
+}

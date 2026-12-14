@@ -1,0 +1,24 @@
+{
+    "$schema": "../../schema/package.schema.json",
+    "name": "laravel-notification-channels/microsoft-teams",
+    "description": "A Laravel Notification Channel for Microsoft Teams",
+    "repository": "https://github.com/laravel-notification-channels/microsoft-teams",
+    "first_party": false,
+    "capabilities": [
+        "chat-notifications"
+    ],
+    "ports": {
+        "go": {
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/laravel-go-microsoft-teams",
+            "url": "https://github.com/bowerbird-si/laravel-go-microsoft-teams",
+            "notes": "Direct port of 2.2.2 by Bowerbird SI, released as v0.1.0 (alpha): Adaptive Card webhook notifications; 20 abilities covered and 4 differ on purpose, listed in its parity.toml."
+        },
+        "rust": {
+            "status": "in-progress",
+            "name": "laravel-rust-microsoft-teams",
+            "url": "https://github.com/bowerbird-si/laravel-rust-microsoft-teams",
+            "notes": "Direct port of 2.2.2 by Bowerbird SI, released as 0.1.0 (alpha) on crates.io: Adaptive Card webhook notifications; 21 abilities covered and 3 differ on purpose, listed in its parity.toml."
+        }
+    }
+}

@@ -10,8 +10,10 @@
     ],
     "ports": {
         "go": {
-            "status": "not-applicable",
-            "notes": "This is a Blade theme, and Laravel for Go has no Blade. AdminLTE itself can still be used from `html/template` or Inertia views."
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/goblade-adminlte",
+            "url": "https://github.com/bowerbird-si/goblade-adminlte",
+            "notes": "Direct port of laravel-adminlte 4.1.0 for goblade (a Blade engine for Laravel for Go) by Bowerbird SI, released as v0.1.0 (alpha). 56 of its abilities are covered and 32 differ on purpose, each listed in the repository's parity.toml; tested against PHP-generated fixtures. 149 abilities, mostly widgets and options, are still planned."
         },
         "rust": {
             "status": "in-progress",

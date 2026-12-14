@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-openapi-builder",
+    "name": "laravel-rust-openapi-builder",
+    "description": "OpenAPI 3.1 document builder with JSON Schema derivation, Laravel for Rust route introspection and serving.",
+    "status": "in-progress",
+    "capabilities": [
+        "api-documentation"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "dedoc/scramble"
+        }
+    ]
+}

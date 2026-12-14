@@ -9,11 +9,18 @@
     ],
     "ports": {
         "go": {
-            "status": "ported",
-            "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/breadcrumbs",
-            "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/breadcrumbs",
-            "relation": "similar",
-            "notes": "Covers about 80%: named breadcrumbs with parents, parameters, crumbs without URLs, custom data and rendering for the current route, with Bootstrap 5, Tailwind and JSON-LD templates. Not covered: route-model binding of parameters, before/after callbacks, macros and the other five template styles."
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/goblade-breadcrumbs",
+            "url": "https://github.com/bowerbird-si/goblade-breadcrumbs",
+            "notes": "Direct port of laravel-breadcrumbs 10.1.0 for goblade (a Blade engine for Laravel for Go) by Bowerbird SI, released as v0.1.0 (alpha). 39 of its abilities are covered and 20 differ on purpose, each listed in the repository's parity.toml. ozsuite-go's breadcrumbs, under alternatives, is a published package that covers about 80% without being a direct port.",
+            "alternatives": [
+                {
+                    "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/breadcrumbs",
+                    "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/breadcrumbs",
+                    "relation": "similar",
+                    "notes": "Covers about 80%: named breadcrumbs with parents, parameters, crumbs without URLs, custom data and rendering for the current route, with Bootstrap 5, Tailwind and JSON-LD templates. Not covered: route-model binding of parameters, before/after callbacks, macros and the other five template styles."
+                }
+            ]
         },
         "rust": {
             "status": "in-progress",

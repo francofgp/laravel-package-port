@@ -29,6 +29,11 @@
                     "name": "github.com/solutionforest/laravel-image-go",
                     "url": "https://github.com/solutionforest/laravel-image-go",
                     "relation": "similar"
+                },
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-image",
+                    "url": "https://github.com/bowerbird-si/laravel-go-image",
+                    "relation": "port"
                 }
             ]
         },

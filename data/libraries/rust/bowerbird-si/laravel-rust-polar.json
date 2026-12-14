@@ -1,0 +1,13 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-polar",
+    "name": "laravel-rust-polar",
+    "description": "Polar.sh checkout and customer-portal client, verified webhooks and subscription mapping for Laravel for Rust.",
+    "status": "in-progress",
+    "capabilities": [
+        "subscription-billing",
+        "payments",
+        "webhooks"
+    ]
+}

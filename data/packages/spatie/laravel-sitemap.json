@@ -35,6 +35,11 @@
                 {
                     "name": "laravel-rust-sitemaps",
                     "url": "https://github.com/kitze/laravel-rust-sitemaps"
+                },
+                {
+                    "name": "laravel-rust-sitemap",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-sitemap",
+                    "relation": "similar"
                 }
             ]
         }

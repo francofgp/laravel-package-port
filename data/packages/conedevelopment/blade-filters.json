@@ -9,8 +9,10 @@
     ],
     "ports": {
         "go": {
-            "status": "not-applicable",
-            "notes": "Laravel for Go has no Blade. `html/template` pipelines already pass values through functions, such as {{ .Name | upper }}."
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/goblade-filters",
+            "url": "https://github.com/bowerbird-si/goblade-filters",
+            "notes": "Direct port of blade-filters 1.2.0 for goblade (a Blade engine for Laravel for Go) by Bowerbird SI, released as v0.1.0 (alpha). 48 of its abilities are covered and 32 differ on purpose, each listed in the repository's parity.toml; tested against PHP-generated fixtures."
         },
         "rust": {
             "status": "in-progress",

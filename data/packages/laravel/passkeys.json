@@ -43,6 +43,11 @@
                 {
                     "name": "laravel-rust-passkeys",
                     "url": "https://github.com/reusserdesign/laravel-rust-passkeys-server"
+                },
+                {
+                    "name": "laravel-rust-webauthn",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-webauthn",
+                    "relation": "similar"
                 }
             ]
         }

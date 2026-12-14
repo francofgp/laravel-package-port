@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-mcp-oauth",
+    "name": "github.com/bowerbird-si/laravel-go-mcp-oauth",
+    "description": "OAuth 2.1 sign-in for MCP servers in Laravel for Go: discovery documents, client registration (CIMD and DCR), an approval page and rotating hashed tokens.",
+    "status": "in-progress",
+    "capabilities": [
+        "mcp-servers",
+        "oauth-server"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "laravel/mcp"
+        }
+    ]
+}

@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-mjml",
+    "name": "laravel-rust-mjml",
+    "description": "MJML email compiler with CSS inlining and transactional email templates for Laravel for Rust mail.",
+    "status": "in-progress",
+    "capabilities": [
+        "email",
+        "templating"
+    ]
+}

@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/martinshaw/laravel-go-admin",
+    "name": "github.com/martinshaw/laravel-go-admin",
+    "description": "Admin panels for Laravel for Go: several panels of model-driven CRUD resources with a Blueprint.js React UI.",
+    "status": "ported",
+    "capabilities": [
+        "admin-panels"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "filament/filament"
+        }
+    ]
+}

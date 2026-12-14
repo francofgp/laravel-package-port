@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-app-store",
+    "name": "laravel-rust-app-store",
+    "description": "Verifies Apple StoreKit 2 JWS transactions and App Store Server Notifications V2 against the Apple Root CA chain for Laravel for Rust.",
+    "status": "in-progress",
+    "capabilities": [
+        "subscription-billing",
+        "webhooks"
+    ]
+}

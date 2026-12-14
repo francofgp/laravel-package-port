@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/goblade-spaceless",
+    "name": "github.com/bowerbird-si/goblade-spaceless",
+    "description": "Go port of hedronium/spaceless-blade: remove whitespace between HTML tags with the @spaceless directive for goblade.",
+    "status": "in-progress",
+    "capabilities": [
+        "templating"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "go:github.com/bowerbird-si/goblade"
+        }
+    ]
+}

@@ -10,8 +10,10 @@
     ],
     "ports": {
         "go": {
-            "status": "not-applicable",
-            "notes": "Laravel for Go has no Blade. `html/template` views can cache rendered fragments in the framework's cache."
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/goblade-cache",
+            "url": "https://github.com/bowerbird-si/goblade-cache",
+            "notes": "Direct port of blade-cache-directive 1.1.1 for goblade (a Blade engine for Laravel for Go) by Bowerbird SI, released as v0.1.0 (alpha). 23 of its abilities are covered and 19 differ on purpose, each listed in the repository's parity.toml; tested against PHP-generated fixtures."
         },
         "rust": {
             "status": "in-progress",

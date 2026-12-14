@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bastianhenneberg/laravel-rust-contacts",
+    "name": "laravel-rust-contacts",
+    "description": "Address book for Laravel for Rust: people and organizations with their email addresses, phone numbers, postal addresses and affiliations.",
+    "status": "ported",
+    "capabilities": [
+        "phone-numbers-and-addresses"
+    ]
+}

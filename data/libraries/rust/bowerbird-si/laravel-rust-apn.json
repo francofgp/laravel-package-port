@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-apn",
+    "name": "laravel-rust-apn",
+    "description": "Apple Push Notification service client with ES256 token signing and caching, and an `Apn` notification channel for Laravel for Rust.",
+    "status": "in-progress",
+    "capabilities": [
+        "push-notifications"
+    ]
+}

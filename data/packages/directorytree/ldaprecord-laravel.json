@@ -8,6 +8,17 @@
         "authentication"
     ],
     "ports": {
+        "go": {
+            "status": "needs-port",
+            "notes": "No complete port yet. laravel-go-ldap (v0.1.0, alpha) ports the LDAP client, filter and DN escaping, queries, authentication and the service provider, but not Eloquent user sync, the ldap:import, ldap:test and ldap:browse commands, Windows SSO or writing to the directory.",
+            "alternatives": [
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-ldap",
+                    "url": "https://github.com/bowerbird-si/laravel-go-ldap",
+                    "relation": "port"
+                }
+            ]
+        },
         "rust": {
             "status": "needs-port",
             "notes": "No complete port yet. laravel-rust-ldap ports the LDAP client, filter and DN escaping, queries, authentication, group resolution, the service provider and the testing fake, but not Eloquent user sync, the ldap:import, ldap:test and ldap:browse commands, Windows SSO or writing to the directory.",

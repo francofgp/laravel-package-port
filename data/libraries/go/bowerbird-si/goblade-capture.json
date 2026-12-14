@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/goblade-capture",
+    "name": "github.com/bowerbird-si/goblade-capture",
+    "description": "Go port of ryangjchandler/blade-capture-directive: `@capture` and `@endcapture` for goblade, inline partials that a template stores in a variable and calls later with arguments.",
+    "status": "in-progress",
+    "capabilities": [
+        "templating"
+    ],
+    "relations": [
+        {
+            "type": "plugin-of",
+            "target": "go:github.com/bowerbird-si/goblade"
+        }
+    ]
+}

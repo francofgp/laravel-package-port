@@ -7,5 +7,17 @@
     "capabilities": [
         "event-sourcing"
     ],
-    "ports": {}
+    "ports": {
+        "rust": {
+            "status": "needs-port",
+            "notes": "No direct port yet. Lamport does event sourcing for Laravel for Rust with dynamic consistency boundaries instead of aggregates, and has no release yet.",
+            "alternatives": [
+                {
+                    "name": "laravel-lamport",
+                    "url": "https://github.com/heatrate-ai/laravel-lamport",
+                    "relation": "similar"
+                }
+            ]
+        }
+    }
 }

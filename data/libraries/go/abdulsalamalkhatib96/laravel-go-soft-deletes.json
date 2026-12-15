@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/abdulsalamalkhatib96/laravel-go-soft-deletes",
+    "name": "github.com/abdulsalamalkhatib96/laravel-go-soft-deletes",
+    "description": "Typed, tenant-scoped soft deletion and restore over database/sql, with a Laravel for Go adapter.",
+    "status": "ported",
+    "capabilities": [
+        "advanced-queries"
+    ]
+}

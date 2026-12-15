@@ -12,7 +12,20 @@
             "status": "ported",
             "name": "github.com/momotombodevs/laravel-go/chunkupload",
             "url": "https://github.com/momotombodevs/laravel-go/tree/main/chunkupload",
-            "notes": "Receives Resumable.js, Flow.js, simple-uploader.js, Dropzone and Content-Range chunked uploads on any storage disk, with a scheduled clear command. No Plupload, ng-file-upload or custom handlers."
+            "notes": "Receives Resumable.js, Flow.js, simple-uploader.js, Dropzone and Content-Range chunked uploads on any storage disk, with a scheduled clear command. No Plupload, ng-file-upload or custom handlers.",
+            "alternatives": [
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-chunk-upload",
+                    "url": "https://github.com/bowerbird-si/laravel-go-chunk-upload",
+                    "relation": "port"
+                }
+            ]
+        },
+        "rust": {
+            "status": "ported",
+            "name": "laravel-rust-chunk-upload",
+            "url": "https://github.com/bowerbird-si/laravel-rust-chunk-upload",
+            "notes": "Direct port of 1.6.3: Resumable.js, Flow.js, Plupload, Dropzone, ng-file-upload, simple-uploader and Content-Range chunked uploads."
         }
     }
 }

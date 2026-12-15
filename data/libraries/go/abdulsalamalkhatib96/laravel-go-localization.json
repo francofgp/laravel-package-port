@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/abdulsalamalkhatib96/laravel-go-localization",
+    "name": "github.com/abdulsalamalkhatib96/laravel-go-localization",
+    "description": "Validated JSON translation catalogs with Accept-Language negotiation and Arabic and English plural rules, with a Laravel for Go package.",
+    "status": "ported",
+    "capabilities": [
+        "translations"
+    ]
+}

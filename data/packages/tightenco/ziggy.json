@@ -12,7 +12,14 @@
             "status": "ported",
             "name": "github.com/tighten/ziggy-go",
             "url": "https://github.com/tighten/ziggy-go",
-            "official": true
+            "official": true,
+            "alternatives": [
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-js-routes",
+                    "url": "https://github.com/bowerbird-si/laravel-go-js-routes",
+                    "relation": "port"
+                }
+            ]
         },
         "rust": {
             "status": "ported",
@@ -23,6 +30,11 @@
                 {
                     "name": "laravel-rust-ziggy",
                     "url": "https://github.com/WentTheFox/laravel-rust-ziggy"
+                },
+                {
+                    "name": "laravel-rust-js-routes",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-js-routes",
+                    "relation": "port"
                 }
             ]
         }

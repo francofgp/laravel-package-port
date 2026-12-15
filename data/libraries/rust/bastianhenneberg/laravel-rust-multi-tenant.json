@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bastianhenneberg/laravel-rust-multi-tenant",
+    "name": "laravel-rust-multi-tenant",
+    "description": "Database-per-tenant multi-tenancy for Laravel for Rust, with each request's tenant found by its host.",
+    "status": "ported",
+    "capabilities": [
+        "multi-tenancy"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "stancl/tenancy"
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/abdulsalamalkhatib96/laravel-go-telemetry",
+    "name": "github.com/abdulsalamalkhatib96/laravel-go-telemetry",
+    "description": "OpenTelemetry metrics and structured logging for Laravel for Go applications.",
+    "status": "ported",
+    "capabilities": [
+        "application-monitoring"
+    ]
+}

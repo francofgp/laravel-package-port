@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/Appforge-Solution/laravel-rust-simplepay",
+    "name": "laravel-simplepay",
+    "description": "OTP SimplePay v2 payments with IPN verification, refunds and two-step capture, and a Laravel for Rust provider.",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ]
+}

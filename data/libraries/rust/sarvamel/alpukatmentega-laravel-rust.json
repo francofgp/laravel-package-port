@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/sarvamel/alpukatmentega-laravel-rust",
+    "name": "alpukatmentega-laravel",
+    "description": "Place and location master data for Laravel for Rust: one tree of sites, buildings, floors, rooms, racks and other named places.",
+    "status": "ported",
+    "capabilities": [
+        "trees-and-hierarchies"
+    ]
+}

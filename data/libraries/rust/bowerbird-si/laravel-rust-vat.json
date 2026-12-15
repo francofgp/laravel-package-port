@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-vat",
+    "name": "laravel-rust-vat",
+    "description": "EU VAT number validation, VIES verification, VAT rates and country helpers for Laravel for Rust (port of ibericode/vat).",
+    "status": "ported",
+    "capabilities": [
+        "invoicing",
+        "validation"
+    ]
+}

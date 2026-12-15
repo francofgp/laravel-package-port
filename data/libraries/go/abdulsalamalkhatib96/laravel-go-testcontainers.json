@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/abdulsalamalkhatib96/laravel-go-testcontainers",
+    "name": "github.com/abdulsalamalkhatib96/laravel-go-testcontainers",
+    "description": "Per-test MySQL, PostgreSQL and Redis services on Testcontainers, wired into Laravel for Go tests.",
+    "status": "ported",
+    "capabilities": [
+        "testing"
+    ]
+}

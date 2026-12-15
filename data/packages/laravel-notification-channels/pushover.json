@@ -9,8 +9,10 @@
     ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. No maintained general-purpose library: `github.com/gregdel/pushover`, the most used Go client, hasn't had a release since September 2025. A custom notification channel can call Pushover's API."
+            "status": "ported",
+            "name": "github.com/francofgp/laravel-pushover-go",
+            "url": "https://github.com/francofgp/laravel-pushover-go",
+            "notes": "Direct port of 6.0.0: the Pushover notification channel and PushoverMessage options."
         },
         "rust": {
             "status": "ported",

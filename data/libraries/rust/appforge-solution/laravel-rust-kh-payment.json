@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/Appforge-Solution/laravel-rust-kh-payment",
+    "name": "laravel-kh-payment",
+    "description": "K&H Payment Gateway client with RSA-SHA256 signed requests, verified responses and a Laravel for Rust provider.",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/icansemiz/laravel-go-opensearch",
+    "name": "github.com/icansemiz/laravel-go-opensearch",
+    "description": "OpenSearch engine for Laravel for Go's model search, with batch imports, model sync and reindexing behind an alias.",
+    "status": "ported",
+    "capabilities": [
+        "full-text-search"
+    ]
+}

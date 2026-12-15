@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/Appforge-Solution/laravel-rust-hu-carriers",
+    "name": "laravel-hu-carriers",
+    "description": "One shipping API for the Hungarian parcel carriers GLS, MPL, Foxpost and Packeta, with a Laravel for Rust provider.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients"
+    ]
+}

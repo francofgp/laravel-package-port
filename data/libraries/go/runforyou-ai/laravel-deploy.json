@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/runforyou-ai/laravel-deploy",
+    "name": "github.com/runforyou-ai/laravel-deploy",
+    "description": "Deploys Laravel for Go apps to Ubuntu servers as hardened systemd services, with roll-forward releases and an SSH-based CLI for status, logs and env files.",
+    "status": "ported",
+    "capabilities": [
+        "deployment"
+    ]
+}

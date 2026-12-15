@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/PrevailExcel/laravel-go-rust-intellisense",
+    "name": "laravel-go-rust-ls",
+    "description": "Language server and editor extensions for Laravel for Go and Laravel for Rust apps: autocomplete, go to definition and checks for routes, views, Inertia pages, env keys and tables.",
+    "status": "in-progress",
+    "capabilities": [
+        "static-analysis"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "barryvdh/laravel-ide-helper"
+        }
+    ]
+}

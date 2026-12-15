@@ -18,6 +18,17 @@
                     "relation": "similar"
                 }
             ]
+        },
+        "go": {
+            "status": "needs-port",
+            "notes": "No direct port yet. Bowerbird SI's laravel-go-prometheus is a metrics registry and HTTP duration middleware, not a port of this package's collectors and export route.",
+            "alternatives": [
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-prometheus",
+                    "url": "https://github.com/bowerbird-si/laravel-go-prometheus",
+                    "relation": "similar"
+                }
+            ]
         }
     }
 }

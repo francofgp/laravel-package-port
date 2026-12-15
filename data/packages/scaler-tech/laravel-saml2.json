@@ -15,8 +15,10 @@
             "notes": "Community port of scaler-tech/laravel-saml2 and onelogin/php-saml with Laravel for Rust integration, pure-Rust Exclusive C14N and XML-DSig verification, tested against PHP fixtures. v0.1.0, labeled alpha."
         },
         "go": {
-            "status": "needs-port",
-            "notes": "No direct port yet. laravel-go-saml2 ports jeffersongoncalves/laravel-saml2, a similar multi-tenant SAML 2.0 Service Provider built on crewjam/saml.",
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/laravel-go-saml2",
+            "url": "https://github.com/bowerbird-si/laravel-go-saml2",
+            "notes": "Community port of 2.7.2 by Bowerbird SI with Laravel for Go integration, Exclusive C14N and strict XML-DSig verification, released as v0.1.1 (alpha). Its parity.toml lists 5 of 15 abilities covered and 10 that differ on purpose. laravel-go-saml2 by jeffersongoncalves ports jeffersongoncalves/laravel-saml2, a similar package.",
             "alternatives": [
                 {
                     "name": "github.com/jeffersongoncalves/laravel-go-saml2",

@@ -19,6 +19,11 @@
                     "url": "https://github.com/chromedp/chromedp",
                     "relation": "similar",
                     "general_purpose": true
+                },
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-pdf",
+                    "url": "https://github.com/bowerbird-si/laravel-go-pdf",
+                    "relation": "port"
                 }
             ]
         },

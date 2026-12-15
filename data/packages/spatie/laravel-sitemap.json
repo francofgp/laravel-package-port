@@ -18,6 +18,11 @@
                 {
                     "name": "laravel-go-sitemaps",
                     "url": "https://github.com/kitze/laravel-go-sitemaps"
+                },
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-sitemap",
+                    "url": "https://github.com/bowerbird-si/laravel-go-sitemap",
+                    "relation": "similar"
                 }
             ]
         },

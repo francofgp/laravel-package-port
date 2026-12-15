@@ -24,6 +24,11 @@
                     "name": "github.com/sanlilab/laravel-go-auth/passkeys",
                     "url": "https://github.com/sanlilab/laravel-go-auth/tree/main/passkeys",
                     "relation": "similar"
+                },
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-webauthn",
+                    "url": "https://github.com/bowerbird-si/laravel-go-webauthn",
+                    "relation": "similar"
                 }
             ]
         },

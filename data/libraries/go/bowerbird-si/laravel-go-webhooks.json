@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-webhooks",
+    "name": "github.com/bowerbird-si/laravel-go-webhooks",
+    "description": "Sign and verify Standard Webhooks for Laravel for Go.",
+    "status": "in-progress",
+    "capabilities": [
+        "webhooks"
+    ]
+}

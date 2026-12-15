@@ -29,6 +29,11 @@
                     "name": "github.com/sanlilab/laravel-go-channels/webpush",
                     "url": "https://github.com/sanlilab/laravel-go-channels/tree/main/webpush",
                     "relation": "similar"
+                },
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-webpush",
+                    "url": "https://github.com/bowerbird-si/laravel-go-webpush",
+                    "relation": "port"
                 }
             ]
         },
@@ -44,6 +49,11 @@
                 {
                     "name": "laravel-webpush",
                     "url": "https://github.com/ozkanozcan/laravel-webpush-rust",
+                    "relation": "port"
+                },
+                {
+                    "name": "laravel-rust-webpush",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-webpush",
                     "relation": "port"
                 }
             ]

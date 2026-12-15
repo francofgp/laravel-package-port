@@ -22,6 +22,11 @@
                 {
                     "name": "github.com/ozkanozcan/ozsuite-go/laravelgo/fastexcel",
                     "url": "https://github.com/ozkanozcan/ozsuite-go/tree/main/laravelgo/fastexcel"
+                },
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-excel",
+                    "url": "https://github.com/bowerbird-si/laravel-go-excel",
+                    "relation": "port"
                 }
             ]
         },
@@ -46,6 +51,11 @@
                 {
                     "name": "laravel-fastexcel",
                     "url": "https://github.com/ozkanozcan/laravel-fast-excel-rust"
+                },
+                {
+                    "name": "laravel-rust-excel",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-excel",
+                    "relation": "port"
                 }
             ]
         }

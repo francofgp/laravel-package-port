@@ -1,0 +1,17 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-openapi-builder",
+    "name": "github.com/bowerbird-si/laravel-go-openapi-builder",
+    "description": "OpenAPI 3.1 document builder with JSON Schema derivation and Laravel for Go route introspection.",
+    "status": "in-progress",
+    "capabilities": [
+        "api-documentation"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "dedoc/scramble"
+        }
+    ]
+}

@@ -9,8 +9,10 @@
     ],
     "ports": {
         "go": {
-            "status": "needs-port",
-            "notes": "No Laravel port yet. `github.com/microcosm-cc/bluemonday` is a general-purpose library, not a Laravel package. An allowlist HTML sanitizer.",
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/laravel-go-purifier",
+            "url": "https://github.com/bowerbird-si/laravel-go-purifier",
+            "notes": "Port of the package, checked against mews/purifier 3.4.4 with PHP-generated fixtures (46 of 57 abilities covered, the rest intentionally stricter). Registered as a Laravel for Go package; no config publishing. Early release (v0.1.0, alpha).",
             "alternatives": [
                 {
                     "name": "github.com/microcosm-cc/bluemonday",

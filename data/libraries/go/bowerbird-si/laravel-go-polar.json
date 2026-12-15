@@ -1,0 +1,13 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-polar",
+    "name": "github.com/bowerbird-si/laravel-go-polar",
+    "description": "Polar.sh checkout and customer-portal client, verified webhooks and subscription mapping for Laravel for Go.",
+    "status": "in-progress",
+    "capabilities": [
+        "subscription-billing",
+        "payments",
+        "webhooks"
+    ]
+}

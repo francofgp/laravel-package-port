@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-cron",
+    "name": "laravel-rust-cron",
+    "description": "Rust port of dragonmantank/cron-expression: parse and validate cron expressions and compute run dates with time zones and DST.",
+    "status": "in-progress",
+    "capabilities": [
+        "dates-and-calendars"
+    ]
+}

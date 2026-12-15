@@ -27,12 +27,16 @@
             ]
         },
         "rust": {
-            "status": "ported",
-            "name": "laravel-geoip",
-            "url": "https://github.com/ozkanozcan/laravel-geoip-rust",
-            "relation": "similar",
-            "notes": "Covers about 78%: the request's location, lookups by IP, MaxMind database and web service, ipinfo and ip-api drivers, fallbacks, custom drivers, locales and an update command. Not covered: the other four drivers, `fake()` and sharing the database through a disk.",
+            "status": "in-progress",
+            "name": "laravel-rust-location",
+            "url": "https://github.com/bowerbird-si/laravel-rust-location",
+            "notes": "Direct community port of 7.8.2 by Bowerbird SI, released as 0.1.0 (alpha) on crates.io: pluggable drivers, fallbacks, MaxMind database and testing fakes; 35 of 46 abilities covered and 11 differ on purpose, listed in its parity.toml. laravel-geoip is a similar package covering about 78%.",
             "alternatives": [
+                {
+                    "name": "laravel-geoip",
+                    "url": "https://github.com/ozkanozcan/laravel-geoip-rust",
+                    "relation": "similar"
+                },
                 {
                     "name": "maxminddb",
                     "url": "https://github.com/oschwald/maxminddb-rust",

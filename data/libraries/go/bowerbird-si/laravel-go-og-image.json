@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-og-image",
+    "name": "github.com/bowerbird-si/laravel-go-og-image",
+    "description": "Open Graph SVG and PNG card generator with cached fonts and pluggable templates for Laravel for Go.",
+    "status": "in-progress",
+    "capabilities": [
+        "seo-meta-tags",
+        "image-processing"
+    ]
+}

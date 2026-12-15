@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-apn",
+    "name": "github.com/bowerbird-si/laravel-go-apn",
+    "description": "Apple Push Notification service HTTP/2 client with ES256 token signing and caching for Laravel for Go.",
+    "status": "in-progress",
+    "capabilities": [
+        "push-notifications"
+    ]
+}

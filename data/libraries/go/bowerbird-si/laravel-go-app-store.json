@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-app-store",
+    "name": "github.com/bowerbird-si/laravel-go-app-store",
+    "description": "Verifies Apple StoreKit 2 JWS transactions and App Store Server Notifications V2 against the Apple Root CA chain for Laravel for Go.",
+    "status": "in-progress",
+    "capabilities": [
+        "subscription-billing",
+        "webhooks"
+    ]
+}

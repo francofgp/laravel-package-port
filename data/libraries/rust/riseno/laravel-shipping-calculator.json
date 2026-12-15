@@ -1,0 +1,12 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-shipping-calculator",
+    "name": "laravel-shipping-calculator",
+    "description": "Shipping rates by zone, weight or price and live carrier quotes from Shippo, cached and rechecked at checkout, for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "api-clients",
+        "money-and-currency"
+    ]
+}

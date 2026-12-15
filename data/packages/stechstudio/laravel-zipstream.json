@@ -12,7 +12,20 @@
             "status": "ported",
             "name": "github.com/momotombodevs/laravel-go/zipstream",
             "url": "https://github.com/momotombodevs/laravel-go/tree/main/zipstream",
-            "notes": "Streams zips built from local files, storage disks and raw content, or saves them to a disk. No http:// or s3:// sources, caching, events or ASCII filename option."
+            "notes": "Streams zips built from local files, storage disks and raw content, or saves them to a disk. No http:// or s3:// sources, caching, events or ASCII filename option.",
+            "alternatives": [
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-zipstream",
+                    "url": "https://github.com/bowerbird-si/laravel-go-zipstream",
+                    "relation": "port"
+                }
+            ]
+        },
+        "rust": {
+            "status": "in-progress",
+            "name": "laravel-rust-zipstream",
+            "url": "https://github.com/bowerbird-si/laravel-rust-zipstream",
+            "notes": "Direct community port of 5.15.0 by Bowerbird SI, released as 0.1.0 (alpha) on crates.io: streaming ZIP and ZIP64 downloads; 33 of 43 abilities covered and 10 differ on purpose, listed in its parity.toml."
         }
     }
 }

@@ -16,6 +16,12 @@
                 {
                     "name": "laravel-go-admin",
                     "url": "https://github.com/kitze/laravel-go-admin"
+                },
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-impersonate",
+                    "url": "https://github.com/bowerbird-si/laravel-go-impersonate",
+                    "relation": "port",
+                    "notes": "Alpha release."
                 }
             ]
         },
@@ -27,6 +33,12 @@
                 {
                     "name": "laravel-rust-admin",
                     "url": "https://github.com/kitze/laravel-rust-admin"
+                },
+                {
+                    "name": "laravel-rust-impersonate",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-impersonate",
+                    "relation": "port",
+                    "notes": "Alpha release."
                 }
             ]
         }

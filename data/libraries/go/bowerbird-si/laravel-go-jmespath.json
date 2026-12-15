@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-jmespath",
+    "name": "github.com/bowerbird-si/laravel-go-jmespath",
+    "description": "JMESPath query parser and evaluator for JSON documents for Laravel for Go (port of mtdowling/jmespath.php).",
+    "status": "in-progress",
+    "capabilities": [
+        "data-objects"
+    ]
+}

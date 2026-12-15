@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-secure-headers",
+    "name": "github.com/bowerbird-si/laravel-go-secure-headers",
+    "description": "HTTP security headers, CSP, HSTS and Permissions-Policy middleware for Laravel for Go (port of bepsvpt/secure-headers).",
+    "status": "in-progress",
+    "capabilities": [
+        "xss-protection"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "spatie/laravel-csp",
+            "notes": "Sets a Content-Security-Policy among many other security headers."
+        }
+    ]
+}

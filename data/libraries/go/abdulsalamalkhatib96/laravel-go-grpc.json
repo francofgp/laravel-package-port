@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/abdulsalamalkhatib96/laravel-go-grpc",
+    "name": "github.com/abdulsalamalkhatib96/laravel-go-grpc",
+    "description": "gRPC servers and clients with TLS, auth, validation and health checks, plus an experimental Laravel for Go adapter.",
+    "status": "ported",
+    "capabilities": [
+        "rest-apis"
+    ]
+}

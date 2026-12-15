@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/riseno/laravel-cart",
+    "name": "laravel-cart",
+    "description": "Shopping carts for guests and signed-in users that merge on login, keep line prices and check out once, for Laravel for Rust.",
+    "status": "ported",
+    "capabilities": [
+        "payments"
+    ]
+}

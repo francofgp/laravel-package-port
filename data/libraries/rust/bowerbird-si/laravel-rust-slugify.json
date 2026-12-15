@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-slugify",
+    "name": "laravel-rust-slugify",
+    "description": "Multilingual URL slug generator with language rulesets for Laravel for Rust (port of cocur/slugify).",
+    "status": "in-progress",
+    "capabilities": [
+        "slugs"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "cviebrock/eloquent-sluggable",
+            "notes": "Ports cocur/slugify, the slug generator eloquent-sluggable uses."
+        }
+    ]
+}

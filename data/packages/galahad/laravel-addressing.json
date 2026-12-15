@@ -11,7 +11,21 @@
         "rust": {
             "status": "ported",
             "name": "laravel-addressing-rs",
-            "url": "https://github.com/jfatr/laravel-addressing-rs"
+            "url": "https://github.com/jfatr/laravel-addressing-rs",
+            "alternatives": [
+                {
+                    "name": "laravel-rust-addressing",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-addressing",
+                    "relation": "port",
+                    "notes": "Alpha release (v0.1.0). Also ports commerceguys/addressing."
+                }
+            ]
+        },
+        "go": {
+            "status": "in-progress",
+            "name": "github.com/bowerbird-si/laravel-go-addressing",
+            "url": "https://github.com/bowerbird-si/laravel-go-addressing",
+            "notes": "Alpha release (v0.1.0). Community port that also ports commerceguys/addressing: address formats, subdivisions and zones."
         }
     }
 }

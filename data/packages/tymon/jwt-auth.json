@@ -19,6 +19,12 @@
                     "url": "https://github.com/golang-jwt/jwt",
                     "relation": "similar",
                     "general_purpose": true
+                },
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-jwt-auth",
+                    "url": "https://github.com/bowerbird-si/laravel-go-jwt-auth",
+                    "relation": "similar",
+                    "notes": "Alpha release (v0.1.0). Ports php-open-source-saver/jwt-auth, the maintained fork of this package."
                 }
             ]
         },
@@ -31,6 +37,12 @@
                     "name": "jwt-laravel-rust",
                     "url": "https://github.com/yusufalper/jwt-laravel-rust",
                     "relation": "port"
+                },
+                {
+                    "name": "laravel-rust-jwt-auth",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-jwt-auth",
+                    "relation": "similar",
+                    "notes": "Alpha release (v0.1.0). Ports php-open-source-saver/jwt-auth, the maintained fork of this package."
                 }
             ]
         }

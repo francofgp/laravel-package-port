@@ -1,0 +1,11 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-sepa-xml",
+    "name": "laravel-rust-sepa-xml",
+    "description": "ISO 20022 SEPA XML credit transfer and direct debit generation for Laravel for Rust (reimplements digitick/sepa-xml).",
+    "status": "in-progress",
+    "capabilities": [
+        "payments"
+    ]
+}

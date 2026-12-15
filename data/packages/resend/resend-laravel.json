@@ -24,6 +24,12 @@
                 {
                     "name": "github.com/jeffersongoncalves/laravel-go-resend",
                     "url": "https://github.com/jeffersongoncalves/laravel-go-resend"
+                },
+                {
+                    "name": "github.com/bowerbird-si/laravel-go-resend",
+                    "url": "https://github.com/bowerbird-si/laravel-go-resend",
+                    "relation": "port",
+                    "notes": "Alpha release (v0.1.0). Also ports resend/resend-php, with webhook verification."
                 }
             ]
         },
@@ -36,6 +42,12 @@
                 {
                     "name": "laravel-rust-resend",
                     "url": "https://github.com/jeffersongoncalves/laravel-rust-resend"
+                },
+                {
+                    "name": "laravel-rust-resend",
+                    "url": "https://github.com/bowerbird-si/laravel-rust-resend",
+                    "relation": "port",
+                    "notes": "Alpha release (v0.1.0). Also ports resend/resend-php, with webhook verification."
                 }
             ]
         }

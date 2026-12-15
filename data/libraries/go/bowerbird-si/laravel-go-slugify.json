@@ -1,0 +1,18 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "go",
+    "url": "https://github.com/bowerbird-si/laravel-go-slugify",
+    "name": "github.com/bowerbird-si/laravel-go-slugify",
+    "description": "Multilingual URL slug generator with language rulesets for Laravel for Go (port of cocur/slugify).",
+    "status": "in-progress",
+    "capabilities": [
+        "slugs"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "cviebrock/eloquent-sluggable",
+            "notes": "Ports cocur/slugify, the slug generator eloquent-sluggable uses."
+        }
+    ]
+}

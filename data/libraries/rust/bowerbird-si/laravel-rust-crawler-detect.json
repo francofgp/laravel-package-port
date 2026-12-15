@@ -1,0 +1,19 @@
+{
+    "$schema": "../../../schema/library.schema.json",
+    "language": "rust",
+    "url": "https://github.com/bowerbird-si/laravel-rust-crawler-detect",
+    "name": "laravel-rust-crawler-detect",
+    "description": "Bot, crawler and spider detection from the User-Agent and related headers for Laravel for Rust (port of jaybizzle/crawler-detect).",
+    "status": "in-progress",
+    "capabilities": [
+        "user-agent-detection",
+        "bot-protection"
+    ],
+    "relations": [
+        {
+            "type": "similar-to",
+            "target": "jenssegers/agent",
+            "notes": "Ports jaybizzle/crawler-detect, the crawler detector jenssegers/agent uses for isRobot."
+        }
+    ]
+}
